@@ -1,0 +1,90 @@
+{
+  "metrics": [
+    {
+      "id": "metric-001",
+      "label": "Recomendaciones generadas",
+      "value": 247,
+      "unit": "sesiones",
+      "trend": "up",
+      "trendPercentage": 12,
+      "isSimulated": true
+    },
+    {
+      "id": "metric-002",
+      "label": "Solicitudes comerciales",
+      "value": 38,
+      "unit": "solicitudes",
+      "trend": "up",
+      "trendPercentage": 8,
+      "isSimulated": true
+    },
+    {
+      "id": "metric-003",
+      "label": "Conversión simulada",
+      "value": 15.4,
+      "unit": "%",
+      "trend": "stable",
+      "trendPercentage": 0,
+      "isSimulated": true
+    },
+    {
+      "id": "metric-004",
+      "label": "Solicitudes co-desarrollo",
+      "value": 7,
+      "unit": "solicitudes",
+      "trend": "up",
+      "trendPercentage": 40,
+      "isSimulated": true
+    },
+    {
+      "id": "metric-005",
+      "label": "Tiempo medio hasta solicitud",
+      "value": 4.2,
+      "unit": "minutos",
+      "trend": "down",
+      "trendPercentage": -5,
+      "isSimulated": true
+    },
+    {
+      "id": "metric-006",
+      "label": "Productos comparados",
+      "value": 183,
+      "unit": "comparaciones",
+      "trend": "up",
+      "trendPercentage": 22,
+      "isSimulated": true
+    }
+  ],
+  "topProducts": [
+    { "productName": "Barra Rústica Norte", "count": 89 },
+    { "productName": "Mini Gourmet", "count": 74 },
+    { "productName": "Bocadillo Urbano", "count": 61 },
+    { "productName": "Panecillo Hotel", "count": 55 },
+    { "productName": "Burger Artesana", "count": 48 }
+  ],
+  "segmentActivity": [
+    { "segment": "Restaurante", "count": 82 },
+    { "segment": "Hotel", "count": 67 },
+    { "segment": "Cafetería", "count": 54 },
+    { "segment": "Catering", "count": 31 },
+    { "segment": "Colectividades", "count": 13 }
+  ],
+  "geographicDistribution": [
+    { "region": "Cataluña (simulado)", "count": 71 },
+    { "region": "Madrid (simulado)", "count": 58 },
+    { "region": "Andalucía (simulado)", "count": 42 },
+    { "region": "Valencia (simulado)", "count": 38 },
+    { "region": "País Vasco (simulado)", "count": 22 },
+    { "region": "Otras (simulado)", "count": 16 }
+  ],
+  "weeklyEvolution": [
+    { "week": "S1", "recommendations": 28, "requests": 3 },
+    { "week": "S2", "recommendations": 35, "requests": 5 },
+    { "week": "S3", "recommendations": 31, "requests": 4 },
+    { "week": "S4", "recommendations": 42, "requests": 6 },
+    { "week": "S5", "recommendations": 38, "requests": 5 },
+    { "week": "S6", "recommendations": 47, "requests": 7 },
+    { "week": "S7", "recommendations": 26, "requests": 8 }
+  ],
+  "isSimulated": true
+}
